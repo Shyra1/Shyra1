@@ -1,16 +1,13 @@
-## Hi there 👋
+# Shyra1
 
-<!--
-**Shyra1/Shyra1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Проекты
 
-Here are some ideas to get you started:
+### AirFry Arena
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Командная учебная 3D-игра для двух игроков по локальной сети.
+
+**Моя роль — 3D-графика и взаимодействие с объектами.** В моей части проекта — интеграция OpenGL/OpenTK в Avalonia, отрисовка аэрогриля, анимация корзины и камеры, модели продуктов, выбор объектов мышью и визуализация приготовления. Для реализации использовал Codex.
+
+**Технологии** — C#, .NET 10, Avalonia, OpenGL, OpenTK и GLSL.
+
+[Репозиторий игры](https://github.com/midfinup1/airfry-arena) · [Мой Pull Request № 9](https://github.com/midfinup1/airfry-arena/pull/9)
